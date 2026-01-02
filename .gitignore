@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.idea/
+.vscode/
+KITTI/
+nuscenes/
+*.zip
+*.pth
+*.pt
+outputs/
+plots_and_graphs/
+.DS_Store
